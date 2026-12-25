@@ -10,7 +10,7 @@
 
 ## What is it all about?
 This project blends the speed and sharp visual readability of classic boomer shooters with the heavy, tactical atmosphere of *Aliens vs. Predator* (1999–2010):
-- **Spoiler-free exploration:** multi-level maps with Metroidvania-style shortcuts, genuinely hidden secrets off the beaten path, and locked doors without hand-holding markers.
+- **Spoiler-free exploration:** multi-level maps with interconnected loopback shortcuts, genuinely hidden secrets off the beaten path, and locked doors without hand-holding markers.
 - **Fast, tactical combat:** every weapon and ability has a distinct role — manage energy across Cloaking, Thermal Vision, Plasma Caster, and Netgun, and recover health and energy through melee executions with the Wristblades.
 - **100% custom content:** no stock placeholders — custom PBR textures, synthesized audio, menus, HUD, and Xenomorph enemies built specifically for the game.
 
@@ -19,7 +19,7 @@ This project blends the speed and sharp visual readability of classic boomer sho
 ## Current Content (v0.3.0-beta)
 - **3 Campaign Levels + Test Arena:**
   - `IND01` — *Industrial Sector 01*: 9 interconnected zones, flooded cisterns, cryogenic wing, Derelict excavation, and the Royal Hive Cathedral (5 secrets).
-  - `IND02` — *Orbital Research Deck 02*: Nostromo wing, Space Observation Bridge, Central Orbital Foundry Hub (*DOOM 2016*-inspired), and Reactor Core (5 secrets).
+  - `IND02` — *Orbital Research Deck 02*: Nostromo wing, Space Observation Bridge, Central Orbital Foundry Hub (multi-tiered evolving hub), and Reactor Core (5 secrets).
   - `IND03` — *Sub-Deck 03: Deep Operations*: 10 zones at expanded scale (~2.1× `IND02`), rounded *Aliens*-style tunnels, claustrophobic underground sewers, detention block, reactor, and the Royal Hive Cathedral (6 secrets).
   - `GYM01` — Quick combat test arena.
 - **Xenomorph Enemies (full 5-way rotations across all states):** `Runner`, `Spitter` (acid projectiles), `Facehugger` (latches onto the biomask), `Praetorian`, `Alpha Praetorian`, and animated Eggs.
